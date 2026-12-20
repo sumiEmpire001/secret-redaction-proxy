@@ -1,5 +1,6 @@
 #pragma once
 #include <cstddef>
+#include <cstring>
 #include <string>
 namespace redaction {
 enum Result { OK, INVALID_INPUT, OUTPUT_TOO_LARGE };
